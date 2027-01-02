@@ -354,7 +354,7 @@
                 <div class="feature-item">
                     <i class="fas fa-palette feature-icon"></i>
                     <div class="feature-title">极简美观 UI</div>
-                    <div class="feature-desc">使用Redz Wind Obsidian美观UI</div>
+                    <div class="feature-desc">使用Obsidian美观UI</div>
                 </div>
                 <div class="feature-item">
                     <i class="fas fa-star feature-icon"></i>
@@ -418,13 +418,13 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/JsYb666/Item/refs/hea
                     <button class="copy-btn" onclick="copyScript(this.previousElementSibling.textContent, this)"><i class="fas fa-copy"></i>复制脚本</button>
                 </div>
                 <div class="script-card">
+                    <div class="script-title"><i class="fas fa-code script-icon" aria-hidden="true"></i>角色自定义</div>
+                    <div class="script-code-box">loadstring(game:HttpGet("https://raw.githubusercontent.com/JsYb666/Item/refs/heads/main/Custom-Character"))()</div>
+                    <button class="copy-btn" onclick="copyScript(this.previousElementSibling.textContent, this)"><i class="fas fa-copy"></i>复制脚本</button>
+                </div>                
+                <div class="script-card">
                     <div class="script-title"><i class="fas fa-code script-icon" aria-hidden="true"></i>本熊死铁轨破解版-V3.6</div>
                     <div class="script-code-box">loadstring(game:HttpGet("https://raw.githubusercontent.com/8848870620/Hello-World/refs/heads/main/BH-3.6"))()</div>
-                    <button class="copy-btn" onclick="copyScript(this.previousElementSibling.textContent, this)"><i class="fas fa-copy"></i>复制脚本</button>
-                </div>
-                <div class="script-card">
-                    <div class="script-title"><i class="fas fa-code script-icon" aria-hidden="true"></i>待完善</div>
-                    <div class="script-code-box">...........</div>
                     <button class="copy-btn" onclick="copyScript(this.previousElementSibling.textContent, this)"><i class="fas fa-copy"></i>复制脚本</button>
                 </div>
             </div>
@@ -593,7 +593,6 @@ function initVisualEffects() {
     window.addEventListener('scroll', updateNavigation, { passive: true });
     if (reducedMotion.matches || !('IntersectionObserver' in window)) return;
 
-    // 内容始终可见；观察器只在首次进入视口时附加短动画。
     const observer = new IntersectionObserver(entries => {
         entries.forEach(entry => {
             if (!entry.isIntersecting) return;
@@ -680,7 +679,6 @@ async function loadChangelog(kind) {
             const content = document.createElement('div');
             content.className = 'changelog-content';
             const text = Array.isArray(log.content) ? log.content.join('\n') : String(log.content || '无内容');
-            // 保留既有日志的换行格式，通过纯文本渲染日志内容。
             content.textContent = text.replace(/<br\s*\/?\s*>/gi, '\n');
             item.append(date, content);
             fragment.append(item);
@@ -841,9 +839,9 @@ document.addEventListener('visibilitychange', () => {
 document.addEventListener('DOMContentLoaded', () => {
     const initial = window.location.hash.slice(1);
     showPage(navLinks.some(link => link.dataset.pageTarget === initial) ? initial : 'txscript', false);
-    animateNumber(document.getElementById('exec-count'), 1910393);
-    animateNumber(document.getElementById('user-count'), 538);
-    animateNumber(document.getElementById('free-user-count'), 62920);
+    animateNumber(document.getElementById('exec-count'), 1987048);
+    animateNumber(document.getElementById('user-count'), 546);
+    animateNumber(document.getElementById('free-user-count'), 630641);
     animateNumber(document.getElementById('success-rate'), 98.9, true);
     loadChangelog('paid');
     loadAvatars();
